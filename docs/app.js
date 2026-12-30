@@ -7,7 +7,7 @@ const STATUS = {
 
 const REGION_ORDER = ["港島區", "九龍區", "新界區"];
 
-const data = await fetch("hours.json").then((res) => res.json());
+const data = await fetch("hours.json", { cache: "no-store" }).then((res) => res.json());
 const dateInput = document.querySelector("#date");
 const timeInput = document.querySelector("#time");
 const districtInput = document.querySelector("#district");
