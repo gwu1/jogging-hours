@@ -4,7 +4,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-mkdirSync(join(root, "public"), { recursive: true });
+mkdirSync(join(root, "docs"), { recursive: true });
 
 function unzip(buf) {
   const files = new Map();
@@ -281,6 +281,6 @@ writeFileSync(join(root, "data", "catalog.json"), JSON.stringify({
     ...(venue.address || venue.phone ? { address: venue.address || "", phone: venue.phone || "" } : contactBits(contact || "")),
   })),
 }, null, 2));
-writeFileSync(join(root, "public", "hours.json"), JSON.stringify(hours));
+writeFileSync(join(root, "docs", "hours.json"), JSON.stringify(hours));
 writeFileSync(join(root, "data", "build-summary.txt"), summary.join("\n"), "utf8");
 console.log(summary.join("\n"));
