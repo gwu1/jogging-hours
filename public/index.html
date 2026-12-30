@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>緩步跑開放時間</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <div>
+      <p class="eyebrow">康文署運動場</p>
+      <h1>邊度可以緩步跑</h1>
+      <p class="lede" id="coverage">載入時間表…</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel controls">
+      <div class="modes" role="tablist">
+        <button type="button" class="mode is-on" data-mode="when" role="tab">按日期時間</button>
+        <button type="button" class="mode" data-mode="calendar" role="tab">按地區月曆</button>
+      </div>
+      <div class="fields">
+        <label>日期<input type="date" id="date" /></label>
+        <label>時間<input type="time" id="time" step="1800" /></label>
+        <label>地區
+          <select id="district"><option value="">全部地區</option></select>
+        </label>
+        <label class="check"><input type="checkbox" id="fullOnly" /> 只顯示全場開放</label>
+        <button type="button" id="now" class="ghost">而家</button>
+        <button type="button" id="refresh" class="ghost">更新時間表</button>
+        <div class="progress" id="progress" hidden><div class="progress-bar" id="progressBar"></div></div>
+        <p class="status" id="refreshStatus"></p>
+      </div>
+    </section>
+
+    <section id="whenView"></section>
+    <section id="calendarView" hidden></section>
+  </main>
+
+  <footer>
+    <p>時間表由各場地的 Excel 圖例解讀而成，代號在不同場地意思不同。預訂會隨時更改，出發前請向場地查詢。資料來源：<a href="https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/District.do?ftid=38">康文署各區運動場</a>。</p>
+  </footer>
+  <script src="app.js" type="module"></script>
+</body>
+</html>

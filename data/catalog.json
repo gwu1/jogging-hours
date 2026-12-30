@@ -1,0 +1,616 @@
+{
+  "fetchedAt": "2026-12-30T09:33:26.852Z",
+  "venues": [
+    {
+      "facilityId": "488",
+      "name": "小西灣運動場",
+      "districtId": "2",
+      "district": "東區",
+      "region": "港島區",
+      "intro": "小西灣運動場位於香港小西灣富康街8號，於1996年12月啟用。運動場設有符合國際標準的田徑設施，以及可供進行足球、欖球、射箭活動和比賽的標準草地場。此外，場內還設有可容納11 981名觀眾的有蓋看台。",
+      "maintenanceDay": "逢星期一上午8時至下午5時",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=488&did=2",
+      "files": [
+        {
+          "facilityId": "488",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/488_202612.xlsx"
+        },
+        {
+          "facilityId": "488",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/488_202701.xlsx"
+        }
+      ],
+      "address": "香港小西灣富康街8號",
+      "phone": "2505 1320"
+    },
+    {
+      "facilityId": "547",
+      "name": "香港仔運動場",
+      "districtId": "11",
+      "district": "南區",
+      "region": "港島區",
+      "intro": "香港仔運動場位於香港黃竹坑道108號，於1971年啟用，歡迎團體租用。",
+      "maintenanceDay": "逢星期三(全日)\n逢星期五(下午2時起)",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=547&did=11",
+      "files": [
+        {
+          "facilityId": "547",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/547_202612.xlsx"
+        },
+        {
+          "facilityId": "547",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/547_202701.xlsx"
+        }
+      ],
+      "address": "香港香港仔黃竹坑道108號",
+      "phone": "2552 6043"
+    },
+    {
+      "facilityId": "907",
+      "name": "銅鑼灣運動場",
+      "districtId": "15",
+      "district": "灣仔區",
+      "region": "港島區",
+      "intro": "銅鑼灣運動場於1983年5月啟用，總面積約2.4公頃，毗鄰香港中央圖書館，交通方便。每日開放時間為上午7時至晚上11時。",
+      "maintenanceDay": "逢星期四為草地球場保養日，草地球場暫停開放，其餘設施及訂場服務則不受影響",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=907&did=15",
+      "files": [
+        {
+          "facilityId": "907",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/907_202612.xlsx"
+        },
+        {
+          "facilityId": "907",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/907_202701.xlsx"
+        }
+      ],
+      "address": "銅鑼灣高士威道銅鑼灣運動場",
+      "phone": "2890 5127"
+    },
+    {
+      "facilityId": "933",
+      "name": "灣仔運動場",
+      "districtId": "15",
+      "district": "灣仔區",
+      "region": "港島區",
+      "intro": "灣仔運動場於1979年開始啟用，位處灣仔海傍，毗鄰新鴻基中心，佔地2.7公頃，可容納3000人，運動場設備完善，所有運動器材均達世界田徑聯會(WA)標準，團體可舉辦運動會，田徑比賽，歡迎團體於開放時間內租用。",
+      "maintenanceDay": "逢星期六",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=933&did=15",
+      "files": [],
+      "address": "灣仔杜老誌道20號",
+      "phone": "2827 6987"
+    },
+    {
+      "facilityId": "48",
+      "name": "九龍仔運動場",
+      "districtId": "4",
+      "district": "九龍城區",
+      "region": "九龍區",
+      "intro": "九龍仔運動場位於九龍城延文禮士道13號，於1964年6月啟用。佔地面積約2.13公頃。",
+      "maintenanceDay": "逢星期二",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=48&did=4",
+      "files": [
+        {
+          "facilityId": "48",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/48_202612.xlsx"
+        },
+        {
+          "facilityId": "48",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/48_202701.xlsx"
+        }
+      ],
+      "address": "九龍城延文禮士道13號",
+      "phone": "2337 2603"
+    },
+    {
+      "facilityId": "63",
+      "name": "巴富街運動場",
+      "districtId": "4",
+      "district": "九龍城區",
+      "region": "九龍區",
+      "intro": "巴富街運動場位於何文田石鼓街(毗鄰何文田官立中學)，於1967年6月啟用。該運動場歡迎團體於開放時間內租用。",
+      "maintenanceDay": "逢星期一",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=63&did=4",
+      "files": [
+        {
+          "facilityId": "63",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/63_202612.xlsx"
+        },
+        {
+          "facilityId": "63",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/63_202701.xlsx"
+        }
+      ],
+      "address": "九龍何文田石鼓街",
+      "phone": "2713 6958 / 2762 2084"
+    },
+    {
+      "facilityId": "962",
+      "name": "九龍灣運動場",
+      "districtId": "6",
+      "district": "觀塘區",
+      "region": "九龍區",
+      "intro": "(九龍灣運動場暫停開放至二零二六年十二月三十一日，以便完成重鋪跑道工程。在設施關閉期間，市民可使用黃大仙區的斧山道運動場及九龍城區的九龍仔運動場。不便之處，敬請原諒。如有查詢，請致電2750 8512與場地職員聯絡。) 九龍灣運動場位於九龍灣啟樂街1號，於1987年9月26日啟用。歡迎團體或個別人士申請租用。",
+      "maintenanceDay": "逢星期三",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=962&did=6",
+      "files": [
+        {
+          "facilityId": "962",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/962_202612.xlsx"
+        },
+        {
+          "facilityId": "962",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/962_202701.xlsx"
+        }
+      ],
+      "address": "九龍灣啟樂街1號",
+      "phone": "2750 8512"
+    },
+    {
+      "facilityId": "683",
+      "name": "深水埗運動場",
+      "districtId": "9",
+      "district": "深水埗區",
+      "region": "九龍區",
+      "intro": "深水埗運動場位於九龍長沙灣興華街3號，於1988年1月9日啟用。歡迎團體於開放時間內租用。",
+      "maintenanceDay": "逢星期一上午9時至下午5時",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=683&did=9",
+      "files": [
+        {
+          "facilityId": "683",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/683_202612.xlsx"
+        },
+        {
+          "facilityId": "683",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/683_202701.xlsx"
+        }
+      ],
+      "address": "九龍長沙灣興華街3號",
+      "phone": "2742 9451"
+    },
+    {
+      "facilityId": "723",
+      "name": "斧山道運動場",
+      "districtId": "16",
+      "district": "黃大仙區",
+      "region": "九龍區",
+      "intro": "斧山道運動場位於九龍鑽石山斧山道158號(毗鄰斧山道游泳池)，於1989年9月啟用，歡迎團體於開放時間內租用。",
+      "maintenanceDay": "逢星期一全日",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=723&did=16",
+      "files": [
+        {
+          "facilityId": "723",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/723_202612.xlsx"
+        },
+        {
+          "facilityId": "723",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/723_202701.xlsx"
+        }
+      ],
+      "address": "九龍鑽石山斧山道158號",
+      "phone": "2350 2876"
+    },
+    {
+      "facilityId": "857",
+      "name": "長洲運動場",
+      "districtId": "3",
+      "district": "離島區",
+      "region": "新界區",
+      "intro": "長洲運動場位於長洲花屏路，於1983年4月啟用，是離島區內唯一的一個運動場。 長洲運動場將於2026年10月15日至2027年2月5日暫時關閉以進行翻新工程。不便之處，敬請原諒。有關詳情如下：",
+      "maintenanceDay": "不適用",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=857&did=3",
+      "files": [],
+      "address": "香港中環統一碼頭道38號海港政府大樓6樓622室",
+      "phone": "2852 4845 / 2986 8604"
+    },
+    {
+      "facilityId": "790",
+      "name": "葵涌運動場",
+      "districtId": "5",
+      "district": "葵青區",
+      "region": "新界區",
+      "intro": "葵涌運動場位於新界葵涌興盛路93號(毗鄰葵青劇院)，於1979年8月10日啟用，歡迎團體於開放時間內租用。",
+      "maintenanceDay": "逢星期二",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=790&did=5",
+      "files": [
+        {
+          "facilityId": "790",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/790_202612.xlsx"
+        },
+        {
+          "facilityId": "790",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/790_202701.xlsx"
+        }
+      ],
+      "address": "新界葵涌興盛路93號",
+      "phone": "2429 8039"
+    },
+    {
+      "facilityId": "845",
+      "name": "青衣運動場",
+      "districtId": "5",
+      "district": "葵青區",
+      "region": "新界區",
+      "intro": "(青衣運動場將於2026年12月24日至2027年1月14日進行草地保養及跑道維修工程。工程期間，運動場內的草地及跑道上的部分線道將會暫停開放，但跑道上的其他線道及輔助設施則如常供市民使用。如有任何查詢，請致電2495 7879與場地主管聯絡。) 青衣運動場位於新界青衣青敬路51號(毗鄰青衣游泳池)，於1996年10月26日啟用，歡迎團體於開放時間租用。",
+      "maintenanceDay": "逢星期三",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=845&did=5",
+      "files": [
+        {
+          "facilityId": "845",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/845_202612.xlsx"
+        },
+        {
+          "facilityId": "845",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/845_202701.xlsx"
+        }
+      ],
+      "address": "新界青衣青敬路51號",
+      "phone": "2495 7879"
+    },
+    {
+      "facilityId": "851",
+      "name": "和宜合道運動場",
+      "districtId": "5",
+      "district": "葵青區",
+      "region": "新界區",
+      "intro": "和宜合道運動場位於新界葵涌和宜合道298號(毗鄰北葵涌鄧肇堅體育館)，於1978年11月12日啟用，歡迎團體於開放時間租用。",
+      "maintenanceDay": "逢星期四",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=851&did=5",
+      "files": [
+        {
+          "facilityId": "851",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/851_202612.xlsx"
+        },
+        {
+          "facilityId": "851",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/851_202701.xlsx"
+        }
+      ],
+      "address": "新界葵涌和宜合道298號",
+      "phone": "2429 8196"
+    },
+    {
+      "facilityId": "282",
+      "name": "粉嶺遊樂場",
+      "districtId": "7",
+      "district": "北區",
+      "region": "新界區",
+      "intro": "(粉嶺遊樂場將於2026年12月21日至31日預留作舉辦大型活動用途（詳情請參閱下列時間表）。不便之處，敬請原諒。",
+      "maintenanceDay": "逄星期四",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=282&did=7",
+      "files": [
+        {
+          "facilityId": "282",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/282_202612.xlsx"
+        },
+        {
+          "facilityId": "282",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/282_202701.xlsx"
+        }
+      ],
+      "address": "新界粉嶺新運路55號",
+      "phone": "2675 6925 / 2676 5245"
+    },
+    {
+      "facilityId": "309",
+      "name": "北區運動場",
+      "districtId": "7",
+      "district": "北區",
+      "region": "新界區",
+      "intro": "北區運動場位於上水天平路26號，鄰近龍琛路體育館，於1992年10月25日啟用。歡迎於開放時間內租用。",
+      "maintenanceDay": "逢星期三",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=309&did=7",
+      "files": [
+        {
+          "facilityId": "309",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/309_202612.xlsx"
+        },
+        {
+          "facilityId": "309",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/309_202701.xlsx"
+        }
+      ],
+      "address": "新界上水天平路26號",
+      "phone": "2679 4913"
+    },
+    {
+      "facilityId": "375",
+      "name": "西貢鄧肇堅運動場",
+      "districtId": "8",
+      "district": "西貢區",
+      "region": "新界區",
+      "intro": "西貢鄧肇堅運動場位於西貢福民路41號(毗鄰西貢巴士總站)，重建後於2002年10月18日啟用，歡迎團體租用。",
+      "maintenanceDay": "逢星期一",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=375&did=8",
+      "files": [
+        {
+          "facilityId": "375",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/375_202612.xlsx"
+        },
+        {
+          "facilityId": "375",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/375_202701.xlsx"
+        }
+      ],
+      "address": "西貢福民路41號",
+      "phone": "2791 6410"
+    },
+    {
+      "facilityId": "1060",
+      "name": "將軍澳運動場",
+      "districtId": "8",
+      "district": "西貢區",
+      "region": "新界區",
+      "intro": "將軍澳運動場位於將軍澳寶康路109號，佔地約6公頃，於2006年4月施工建造，於2009年3月落成。整項工程耗資約4億港元。運動場的主要設施包括一個設有固定看台的主場、一個副場，以及其他舉辦田徑活動和比賽必備的設施。所有設施均按照國際田徑聯會的標準設計和興建，適合進行田徑訓練和舉行國際田徑賽事。第五屆東亞運動會的田徑項目曾於2009年12月在這個運動場內進行。",
+      "maintenanceDay": "主場 &ndash; 逢星期一\n副場 &ndash; 逢星期五",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=1060&did=8",
+      "files": [
+        {
+          "facilityId": "1060",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/1060_202612.xlsx"
+        },
+        {
+          "facilityId": "1060",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/1060_202701.xlsx"
+        }
+      ],
+      "address": "將軍澳寶康路109號",
+      "phone": "2177 1255"
+    },
+    {
+      "facilityId": "413",
+      "name": "馬鞍山運動場",
+      "districtId": "10",
+      "district": "沙田區",
+      "region": "新界區",
+      "intro": "馬鞍山運動場位於馬鞍山恆康街1號(毗鄰馬鞍山耀安邨、頌安邨、恆安邨及港鐵恆安站)，於1999年12月28日啟用。場地提供了合乎國際田徑聯會標準的設施，歡迎團體及市民於開放時間內租用。",
+      "maintenanceDay": "逢星期二",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=413&did=10",
+      "files": [
+        {
+          "facilityId": "413",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/413_202612.xlsx"
+        },
+        {
+          "facilityId": "413",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/413_202701.xlsx"
+        }
+      ],
+      "address": "馬鞍山恆康街一號",
+      "phone": "2633 0647"
+    },
+    {
+      "facilityId": "428",
+      "name": "沙田運動場",
+      "districtId": "10",
+      "district": "沙田區",
+      "region": "新界區",
+      "intro": "沙田運動場位於沙田源禾路18號 (毗鄰禾輋邨)，於1984年1月落成及啟用，歡迎團體租用。",
+      "maintenanceDay": "逢星期三",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=428&did=10",
+      "files": [
+        {
+          "facilityId": "428",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/428_202612.xlsx"
+        },
+        {
+          "facilityId": "428",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/428_202701.xlsx"
+        }
+      ],
+      "address": "沙田源禾路18號",
+      "phone": "2698 1326"
+    },
+    {
+      "facilityId": "97",
+      "name": "大埔運動場",
+      "districtId": "12",
+      "district": "大埔區",
+      "region": "新界區",
+      "intro": "大埔運動場位於大埔頭路 21 號，毗鄰大埔游泳池，於1992年9月23日啟用。",
+      "maintenanceDay": "逢星期一中午12時至下午3時",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=97&did=12",
+      "files": [
+        {
+          "facilityId": "97",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/97_202612.xlsx"
+        },
+        {
+          "facilityId": "97",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/97_202701.xlsx"
+        }
+      ],
+      "address": "大埔頭路 21 號",
+      "phone": "2666 0044 / 2666 0344"
+    },
+    {
+      "facilityId": "618",
+      "name": "城門谷運動場",
+      "districtId": "13",
+      "district": "荃灣區",
+      "region": "新界區",
+      "intro": "( 城門谷運動場的跑道設施將於2027年1月4日起 局部圍封，以進行跑道地面維修工程，預計於2027年1月9日完成。詳情如下：",
+      "maintenanceDay": "每周草地保養：逢星期一\n夏季草地保養期：7月上旬至9月上旬期間\n冬季草地保養期：12月中旬至翌年1月上旬期間",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=618&did=13",
+      "files": [
+        {
+          "facilityId": "618",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/618_202612.xlsx"
+        },
+        {
+          "facilityId": "618",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/618_202701.xlsx"
+        }
+      ],
+      "address": "荃灣城門道21號城門谷運動場",
+      "phone": "2411 2145"
+    },
+    {
+      "facilityId": "238",
+      "name": "兆麟運動場",
+      "districtId": "14",
+      "district": "屯門區",
+      "region": "新界區",
+      "intro": "(兆麟運動場的草地足球場將於十二月十一日至十二月三十一日暫停開放，以便進行冬季草地保養工程。在關閉期間，市民可使用屯門鄧肇堅運動場的草地足球場。不便之處，敬請原諒。 如有任何查詢，請致電2441 2609與場地主管聯絡。) 兆麟運動場位於〔地址:屯門兆麟街16號 (毗鄰兆麟苑及安定邨)〕，於1996年9月30日啟用。歡迎團體於開放時間內租用。",
+      "maintenanceDay": "逢星期三",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=238&did=14",
+      "files": [
+        {
+          "facilityId": "238",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/238_202612.xlsx"
+        },
+        {
+          "facilityId": "238",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/238_202701.xlsx"
+        }
+      ],
+      "address": "屯門 兆麟街16號 兆麟運動場",
+      "phone": "2441 2609"
+    },
+    {
+      "facilityId": "263",
+      "name": "屯門鄧肇堅運動場",
+      "districtId": "14",
+      "district": "屯門區",
+      "region": "新界區",
+      "intro": "(屯門鄧肇堅運動場的草地足球場將於二零二七年一月一日至一月二十一日暫停開放，以便進行冬季草地保養工程。在關閉期間，市民可使用兆麟運動場的草地足球場。不便之處，敬請原諒。) 屯門鄧肇堅運動場位於〔地址:屯門青松觀路 (毗鄰澤豐花園及大興邨)〕，於1981年12月17日啟用。歡迎團體於開放時間內租用。",
+      "maintenanceDay": "逢星期一、每月第二及第四個星期四",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=263&did=14",
+      "files": [
+        {
+          "facilityId": "263",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/263_202612.xlsx"
+        },
+        {
+          "facilityId": "263",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/263_202701.xlsx"
+        }
+      ],
+      "address": "屯門 青松觀路 屯門鄧肇堅運動場",
+      "phone": "2463 9633"
+    },
+    {
+      "facilityId": "197",
+      "name": "天水圍運動場",
+      "districtId": "18",
+      "district": "元朗區",
+      "region": "新界區",
+      "intro": "(天水圍運動場的跑道設施將於2026年12月16日起局部圍封，以進行跑道地面維修工程，預計於2027年1月6日完成。詳情如下：",
+      "maintenanceDay": "逢星期三 為天然草地球場保養日，草地球場暫停開放，其餘設施及服務則不受影響。\n每月第二及第四個星期三為場地保養日，早上11時至下午4時暫停開放。",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=197&did=18",
+      "files": [
+        {
+          "facilityId": "197",
+          "yyyymm": "202612",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/197_202612.xlsx"
+        },
+        {
+          "facilityId": "197",
+          "yyyymm": "202701",
+          "ext": "xlsx",
+          "url": "https://www.lcsd.gov.hk/file_upload_clpss/leisure_facilities/lsb/jogging/197_202701.xlsx"
+        }
+      ],
+      "address": "元朗天水圍天瑞路2號",
+      "phone": "2617 3622"
+    },
+    {
+      "facilityId": "214",
+      "name": "元朗大球場",
+      "districtId": "18",
+      "district": "元朗區",
+      "region": "新界區",
+      "intro": "元朗大球場位於元朗體育路6號，於1968年12月啟用。 (元朗大球場於2022年8月15日起暫停開放，以便進行重建工程。重建工程進行期間，市民可使用天水圍運動場。不便之處，敬請原諒。)",
+      "maintenanceDay": "逢星期三為天然草地球場保養日，草地球場暫停開放，其餘設施及服務則不受影響。\n 每月第一及第三個星期四為場地保養日，早上9時至下午1時暫停開放。",
+      "pageUrl": "https://www.lcsd.gov.hk/clpss/tc/webApp/Facility/Details.do?fid=214&did=18",
+      "files": [],
+      "address": "元朗體育路6號",
+      "phone": "2476 1804"
+    }
+  ]
+}
