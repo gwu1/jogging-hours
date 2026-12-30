@@ -12,10 +12,12 @@
   --shared-bg: #e7eef8;
   --closed: #8a3d3d;
   color: var(--ink);
-  font-family: "Segoe UI", "PingFang HK", "Microsoft JhengHei", sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "PingFang TC", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
   background: var(--paper);
 }
 
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 * { box-sizing: border-box; }
 body { margin: 0; }
 a { color: var(--open); }
@@ -23,7 +25,7 @@ a { color: var(--open); }
 .top, main, footer { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
 .top { padding: 36px 0 8px; }
 .eyebrow { margin: 0; letter-spacing: 0.08em; color: var(--open); font-size: 13px; }
-h1 { margin: 4px 0 8px; font-size: 40px; font-weight: 650; letter-spacing: -0.03em; }
+h1 { margin: 4px 0 8px; font-size: 40px; font-weight: 600; letter-spacing: 0; }
 .lede, footer p { color: var(--muted); line-height: 1.5; }
 footer { padding: 8px 0 40px; font-size: 14px; }
 
@@ -93,7 +95,7 @@ input, select { font: inherit; color: var(--ink); background: white; border: 1px
   }
   .day strong { font-size: 15px; }
   .day-desktop { display: none; }
-  .day-count { display: block; margin-top: 2px; color: var(--open); font-size: 12px; font-weight: 650; }
+  .day-count { display: block; margin-top: 2px; color: var(--open); font-size: 12px; font-weight: 600; }
   .day.is-empty strong { color: var(--muted); font-weight: 500; }
   .detail { padding: 12px; scroll-margin-top: 12px; }
   footer { padding-bottom: calc(28px + env(safe-area-inset-bottom)); }
